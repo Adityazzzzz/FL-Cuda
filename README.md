@@ -25,7 +25,7 @@ python -u get_data.py
 
 ### Train and Test
 
-Federated Learning approaches
+Federated Learning approachesL:
 
 Please use the following commands to train a model with federated learning strategy and perform leave-one-subject-out testing.
 
